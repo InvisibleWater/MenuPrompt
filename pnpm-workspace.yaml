@@ -2,20 +2,26 @@ allowBuilds:
   '@quenty/acceltween': true
   '@quenty/baseobject': true
   '@quenty/basicpane': true
+  '@quenty/bindable-utils': set this to true or false
   '@quenty/blend': true
   '@quenty/brio': true
   '@quenty/cancellabledelay': true
   '@quenty/canceltoken': true
+  '@quenty/collectionserviceutils': set this to true or false
   '@quenty/deferred': true
   '@quenty/ducktype': true
   '@quenty/enumutils': true
   '@quenty/gamescalingutils': true
   '@quenty/genericscreenguiprovider': true
+  '@quenty/instance-path': set this to true or false
   '@quenty/instanceutils': true
+  '@quenty/jestutils': set this to true or false
   '@quenty/loader': true
+  '@quenty/lrucache': set this to true or false
   '@quenty/maid': true
   '@quenty/math': true
   '@quenty/nevermore-test-runner': true
+  '@quenty/playermock': set this to true or false
   '@quenty/promise': true
   '@quenty/promisemaid': true
   '@quenty/promptqueue': true
@@ -31,6 +37,7 @@ allowBuilds:
   '@quenty/throttle': true
   '@quenty/timedtween': true
   '@quenty/transitionmodel': true
+  '@quenty/tuple': set this to true or false
   '@quenty/typeutils': true
   '@quenty/uiobjectutils': true
   '@quenty/valuebaseutils': true

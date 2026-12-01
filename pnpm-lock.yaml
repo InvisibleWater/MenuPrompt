@@ -208,402 +208,523 @@ importers:
   .:
     dependencies:
       '@quenty/basicpane':
-        specifier: ^13.31.1
-        version: 13.31.1
-      '@quenty/blend':
-        specifier: ^12.36.1
-        version: 12.36.1
-      '@quenty/gamescalingutils':
-        specifier: ^13.36.1
-        version: 13.36.1
-      '@quenty/genericscreenguiprovider':
         specifier: ^13.39.1
-        version: 13.39.1
+        version: 13.41.0
+      '@quenty/blend':
+        specifier: ^12.51.1
+        version: 12.53.0
+      '@quenty/brio':
+        specifier: ^14.40.0
+        version: 14.40.0
+      '@quenty/collectionserviceutils':
+        specifier: ^8.41.0
+        version: 8.41.0
+      '@quenty/gamescalingutils':
+        specifier: ^13.51.1
+        version: 13.53.0
+      '@quenty/genericscreenguiprovider':
+        specifier: ^13.54.1
+        version: 13.56.0
       '@quenty/loader':
-        specifier: ^10.11.0
-        version: 10.11.0
+        specifier: ^10.11.3
+        version: 10.13.0
       '@quenty/maid':
-        specifier: ^3.9.0
-        version: 3.9.0
+        specifier: ^3.12.3
+        version: 3.14.0
       '@quenty/promise':
-        specifier: ^10.18.1
-        version: 10.18.1
+        specifier: ^10.25.1
+        version: 10.27.0
       '@quenty/promptqueue':
-        specifier: ^1.37.1
-        version: 1.37.1
+        specifier: ^1.52.1
+        version: 1.54.0
       '@quenty/rx':
-        specifier: ^13.28.3
-        version: 13.28.3
+        specifier: ^13.35.1
+        version: 13.37.0
       '@quenty/servicebag':
-        specifier: ^11.18.1
-        version: 11.18.1
+        specifier: ^11.21.3
+        version: 11.23.0
       '@quenty/transitionmodel':
-        specifier: ^7.38.1
-        version: 7.38.1
+        specifier: ^7.53.1
+        version: 7.55.0
       '@quenty/valueobject':
-        specifier: ^13.31.1
-        version: 13.31.1
+        specifier: ^13.39.1
+        version: 13.41.0
 
 packages:
 
-  '@quenty/acceltween@2.7.0':
-    resolution: {integrity: sha512-AY1T7ZR2c9/ZcGyXGjfBzrS1Q6ODYqOZQnHgdhS5X50nNeJUBCYN/YfI7YFa7Yd1niUguXCo+nHqYSQzgbluow==}
+  '@quenty/acceltween@2.10.0':
+    resolution: {integrity: sha512-SXUaF/TN3jHNYI03sESs3+wGTh69sZ3TIXVOvAXEerdwX+tEcfAwiMIf8iLLg04bCJrIvaAqtNY4ekQXpQaCyg==}
 
-  '@quenty/baseobject@10.13.0':
-    resolution: {integrity: sha512-JAbHD5bIhjwI1akXSHLUOsU+Vjp/x89y6wKj472EQgQCwOshEluogE5uqPnDcfqStrFZqrjkaHQZl88vHZikZw==}
+  '@quenty/baseobject@10.18.0':
+    resolution: {integrity: sha512-Fyc4iPGUhfedKdselaZnBwXe2cY90VmTzEKkTSPAX4B8sL44BSylh9HS3qVMJjOO3zRNn081uir5N6CV4f8R/g==}
 
-  '@quenty/basicpane@13.31.1':
-    resolution: {integrity: sha512-KTsjb06EuE33SRwKTlIKeW8GpTQ3M/kJ7Yd/0BkeVU8w2TEUh6oJStJRrGMMXbzAS5wkSC8omlGtNrmwKaP+RQ==}
+  '@quenty/basicpane@13.41.0':
+    resolution: {integrity: sha512-fgsk8Qx/r9P1167CjQiW0Vi8cEyVbfbbkkXyoDYU3QzpaD7wJVIchsiUN6AEU6E4eMi18w3V7mtOVCMteGD0aA==}
 
-  '@quenty/blend@12.36.1':
-    resolution: {integrity: sha512-ofNti+Jb+EtuTegfHg+lDIxPI82SWyTV5NNSYbtESq81RqKizC2qH8e+vSA9ODloKuLpp+qUdUwsRCn/5/g+Nw==}
+  '@quenty/bindable-utils@1.3.0':
+    resolution: {integrity: sha512-KVski5Doxk4sQEesTwWiW7Mn+pFM2PfzklhZ2NjXRGHiCRTLfft2VaCdD1ZVMM4++k+XTlswUeuMSgnOSk/tDQ==}
 
-  '@quenty/brio@14.30.1':
-    resolution: {integrity: sha512-moHugoDyiu+j2maq3CVXqGY/7S+1fJffr152Gtsr5T9/PWkRB7ZY4i5RW8uJNoFIRCzHaP0N0o84dJJIVHGvMA==}
+  '@quenty/blend@12.53.0':
+    resolution: {integrity: sha512-eS251fyB3acKmb3h4bwEDPqNk8sNJviuUw1b57jvh6WY1EKLYICHGOJaX4IMG4TO2wLa9PaBVuBr5VqKUiD8gQ==}
 
-  '@quenty/cancellabledelay@3.6.2':
-    resolution: {integrity: sha512-rBPP8nghqqBsq3g4z5APz9IaEU3OoB6AnqIuKc8oUK27YFlMW+WGE1BG8cAhE8rAD55a36007SLhPfJUiO8v4w==}
+  '@quenty/brio@14.40.0':
+    resolution: {integrity: sha512-kf+CKKp+QlZFtlNdvMQjvhzivEbGxEA2TaNo7oQDG5Wj2Ny7UmZFEBf6+w9XNWrpie9H3HTsteTRt8psB/eEmg==}
 
-  '@quenty/canceltoken@11.19.1':
-    resolution: {integrity: sha512-8eI5ctOkX4OfYPIysDn3yH8fqgeyIEipMHBTACoIsuSRSj3AwAcs1JJfzuekLhQX1BsBYpg8CT/hfDmipJI6cw==}
+  '@quenty/cancellabledelay@3.8.0':
+    resolution: {integrity: sha512-YcqA0d/SRs1lqoS+UpAoxVQPdmjywKhSm9HMiiHiT1+eweoB4y/PGHePCidIUvleVq+rIUidiCv9Brn57vvGsA==}
 
-  '@quenty/deferred@2.3.2':
-    resolution: {integrity: sha512-/8C9cJtnsRa+hvmW5Q94JdZtUz+OUg1+oGq2/3PHTWCoVtmwLTxR+5AHpYzQKaitEIxAIQaZqhuhp5mOTMteTw==}
+  '@quenty/canceltoken@11.28.0':
+    resolution: {integrity: sha512-4aSRZt49Pq345mzzvl2gytg6+Oki9AZSOC3MdhTlZckh5z2tIVhjsjaFjVNsA0RanamASlzL5orxCDfHfPrGyA==}
 
-  '@quenty/ducktype@5.11.0':
-    resolution: {integrity: sha512-VcS+LlWibt273JEjUyLyLkPspo7I0YGatYXisaz/GNzBInSVDgXHkJIvNvkr7SzMqABarnRBE3M8lr0q9DXHBw==}
+  '@quenty/collectionserviceutils@8.41.0':
+    resolution: {integrity: sha512-5d7bCWyp4GivAnVDTF8gkz17kri8XFSC5navfbQi0POgNre829Z2DtWR8luaC8+VgLpcj+qWmMFoktflc66F/g==}
 
-  '@quenty/enumutils@3.4.6':
-    resolution: {integrity: sha512-go/K8zTLG8xQwciZxd+BB6qrFIifErufPGY96g9UcTmDhPaHMHozE7PuIdNpBlWPnPW1o+aWO5jN46mgmdUP9A==}
+  '@quenty/deferred@2.5.0':
+    resolution: {integrity: sha512-3biJyUyilhdwCLiWvUU2Y8UkgC1g5QvJNd4RDfWp12UxIKjOi9itdVl+Ixb7lN2PQL4Lv79FuiP7peNghXLznA==}
 
-  '@quenty/gamescalingutils@13.36.1':
-    resolution: {integrity: sha512-sLeRxshuIJSyNYlqqGYLECzXE3WnrlW61KVDvA4muJCcvfP8Q6+ooZQHND8aohLEffhrnYt73Rx/cOIS+UrytQ==}
+  '@quenty/ducktype@5.13.0':
+    resolution: {integrity: sha512-Oi5xA+J4YIVfJHhvpR5A1xdlkK4Dl3CSew462Cs1JPpPOKUtLWrkWzHK3deJB0J8bfKpZngeE42XzMl+NdKU2Q==}
 
-  '@quenty/genericscreenguiprovider@13.39.1':
-    resolution: {integrity: sha512-yL0eOH16kFKbsB3C4uQn/FruiIUgQ3xmTSmMjEKZEPDMdbri5qmXQmAHS0GkjR6y5lwEWbbH07jeXUJQ/TxEuw==}
+  '@quenty/enumutils@3.6.0':
+    resolution: {integrity: sha512-Q7Lci9PiivfHfDf5ItAokGcerReV3cM5+21GVDHL41yBDGz4IQiVK2tg7Qgs+rbyGT0NNgz6P373ANUIY1YBeA==}
 
-  '@quenty/instanceutils@13.30.1':
-    resolution: {integrity: sha512-zrQvz5ron1gFm/gLrhNChkosSniLnYf/xk3Y/b83sQs7G/XTqgXNObqyctrTbEvJzgeZGDMdu0wIcy30sqX6pg==}
+  '@quenty/gamescalingutils@13.53.0':
+    resolution: {integrity: sha512-1wqMr44TAJP7HeHpGLMwj2ThYA0cHBckmdoKXOPf8PzHhPTkTbjnG9Kincni/J9MxhvJvsKRV1ZGQP6pIH7C4Q==}
 
-  '@quenty/loader@10.11.0':
-    resolution: {integrity: sha512-dijfRLI2bouQjt9OG20aL7waEzJNzzFMXC3+NFm2meCQ7jvCTI5EgmW3eYZHmegFAzmrWtogbQPNR+pIb8T3Zg==}
+  '@quenty/genericscreenguiprovider@13.56.0':
+    resolution: {integrity: sha512-K9qKbfiHM0yCbFgN6ZcmVqNSLoEdho5xbGvf2A7LqzGiJeTcBpzrr5VQGI+oaPm4tysClYvwkehd+HK3vT5owA==}
 
-  '@quenty/maid@3.9.0':
-    resolution: {integrity: sha512-MKyAYZRdIjYUBchMQavT0AXV/nJMmuRn4jIy8gYNV0Ub40Naub7ECGLtIviLwyiwW0FGKS/Wl5tGjHfObvAwUw==}
+  '@quenty/instance-path@1.4.0':
+    resolution: {integrity: sha512-nyrsh14EhUMdB/PCWsz1BteILLS+QEGX9lovalRKCpHgnmWoU8kqNHWUOSPYYxIrmI6gpTqkkV4O9oVT1wQd3g==}
 
-  '@quenty/math@2.7.5':
-    resolution: {integrity: sha512-tYOvmTwijqm1og6QdO+j9EDKSk0/0TCae83H1yUElYWuzV1PAG1Q18VT0Yk0q/05Uduulb2s3Dx6QmyI/qKSgA==}
+  '@quenty/instanceutils@13.40.0':
+    resolution: {integrity: sha512-u35D3BbuCX2iPG+v0Y5l2z/DehMW4nnprHw3C2xIh9IJPlz4tYDEc8c2DSsaVsQNzCKfscUmAVeitb5Eudlvcg==}
 
-  '@quenty/nevermore-test-runner@1.4.0':
-    resolution: {integrity: sha512-mlscddpT+16AY3sW8mJoHoD4nDR94viNQ1sWKC0//bZRaTOHColG2YqE+p6uykeOPXMuwG87c4g0BgjSNJybHQ==}
+  '@quenty/jestutils@1.3.0':
+    resolution: {integrity: sha512-LyL7VJTcRiTzAqZeXW4dltsQoKSO5asobxH1w+5/QDr3fVDBuOy/ueceo4tIas/ySI+/i6spCVPYC3ERpDQneA==}
 
-  '@quenty/promise@10.18.1':
-    resolution: {integrity: sha512-U0/cVc4/4uY43r+BaoGq4wkcAq8q1poISro4vKw/pDTrB1EWLYPDKAhd+cpFybJ1sVV61lp8zj1ys7+qLflNPQ==}
+  '@quenty/loader@10.13.0':
+    resolution: {integrity: sha512-NvfdiYVMnJnSZJmhy0lPqrpQE8UGNoMgHvs+BfpAaStIvyPjXckEdpBbUQ89Xeo5bX5NcWmsB78zP55Ry+pVKA==}
 
-  '@quenty/promisemaid@5.18.1':
-    resolution: {integrity: sha512-j1pQsOn4N2BJGYUOGYu6tDstnU8YarpVUV2Fh/fywD5jW36ZO6yW5p4vMZfosu0TU913p6gEkGw5eGn0JSsPKw==}
+  '@quenty/lrucache@1.12.0':
+    resolution: {integrity: sha512-uv4iaaivsGD0y6C8JUMd0wQcDT8A3HTsvys5shIe8ELsP+ZBgDalUlVljckfviri7EEQYo5UrCu79OrXzek75g==}
 
-  '@quenty/promptqueue@1.37.1':
-    resolution: {integrity: sha512-37yxnRpbqtrgMnLby1XDWixkW5rJ72ZGm5TIzwtN9p0dF3Gx/YaYLn8qhY2SQHzZNKAe48effSxMpBR0/mgLvA==}
+  '@quenty/maid@3.14.0':
+    resolution: {integrity: sha512-0wWkeLl7xW7QdDAlOs08STm+XEdBWinLkaEO9IbGZdjppIX4Cir38nYNMbwjB2ZkAWYxdIDSj6g1LdfOdjTJpQ==}
 
-  '@quenty/rx@13.28.3':
-    resolution: {integrity: sha512-leHMAKXYZ5db+TeR72UVklpk3ACydJvTq8OAuC/Eq2qABh33RkmHoWbax0MMbiDW4k70vyZ2O6kEvANpWrGVTg==}
+  '@quenty/math@2.9.0':
+    resolution: {integrity: sha512-d25mYSTmtt2coFeeXfPqn43zB1BQRq5ryHtLYuAEZOnicg6S/OcXmyQoInR9h9H9Xg6o9bcXS0TCtS83aIuapg==}
 
-  '@quenty/rxsignal@7.28.3':
-    resolution: {integrity: sha512-0a4qKBs/yJ46SJetHddtjLIbVee6K1pI1YA/ofSgaIMsNnbDTIhkgfVHU0gmJewEYTpOzjmkGGFg81S2ZaKPug==}
+  '@quenty/nevermore-test-runner@1.8.0':
+    resolution: {integrity: sha512-pi3tfn7215AaQZmmWmD5GTS+d+NLCaBbBd0cI9GkHXux+y4QuRS7jNHQmVhQu4Sa5J/s2O8eSLPeBdIqVytuEA==}
 
-  '@quenty/servicebag@11.18.1':
-    resolution: {integrity: sha512-P2VneQ+0PrdHFTbZqQz9dlSvgHXKn9eW/zT8QESLovxoS9nGIQMIhC3Bh5zYvXK1cZBhCxZVxuUwH87RdtG3XQ==}
+  '@quenty/playermock@1.13.0':
+    resolution: {integrity: sha512-+Ya3STXZF5aoUZkygZrb0unz+s3L79uPIWrDOjgS9Di/egrTO57km2iGXOF3R9zLltDahCr34vg2PgdGKcF09w==}
 
-  '@quenty/signal@7.13.1':
-    resolution: {integrity: sha512-gc225T/jLNBRFWbgkc3hx3Ta8ufu3iNa+Su1C2n4HAAR6uuRCwhWfH/3S+oqDZgyY9M0MZEMkMzOZHE78AkGNA==}
+  '@quenty/promise@10.27.0':
+    resolution: {integrity: sha512-5g/Pp+Jx4waT8sjaRsPZtilpIuPzW+UQwvKBsOKJoCrsASw3Ew/XQFRApM+4nKjrW767UkC7rhiz8a6Q33G4YQ==}
 
-  '@quenty/spring@10.12.0':
-    resolution: {integrity: sha512-VcGJL6Kgr+KcSPzxIz24GF+chSZZfGMLO3vNnOLVZK5tC6ULGB/5Mi/8diWfZTyZyf0uTv4J0OYUYpFLiC2riQ==}
+  '@quenty/promisemaid@5.27.0':
+    resolution: {integrity: sha512-KwRhKbwaFXKQLX7DBguLsHE8u1O24Ltpz9zi5IV2TZMfgWWA4Vc5LDQIZNq65e1zQmYa2myXtlmo3KUJvHZ3fQ==}
 
-  '@quenty/steputils@3.6.3':
-    resolution: {integrity: sha512-iswkWhiwPn+TM5ktwAs6y3mC7+Tymq/xhXpxQIW8Q2IHgbIArT2kjbbGehRaomtkvKHuqtb3bW/ORnPyK8IKBQ==}
+  '@quenty/promptqueue@1.54.0':
+    resolution: {integrity: sha512-A+xxoUUEw11kl5ych0wXsH0aJtDYxrbMynS9hQRHQwY6xM1WoFn04hFvS+KWG2JJfHpJVcpIQ9RWPOhyp3rYEw==}
 
-  '@quenty/string@3.3.7':
-    resolution: {integrity: sha512-qt9r9b7y5Qz8nGfvizqvgl/Vfjbib1lzCHvSFYDhQeD5cNnUG/cHHx2aJzPRU36064DJNDOlFaX00969jowsEw==}
+  '@quenty/rx@13.37.0':
+    resolution: {integrity: sha512-CIbIELxOh0coC8Tq8Rn0fkirMnW0SctuiaI8xIfgPu4ttJy5bA6/no8i+5QPVWBIvebBHNtP/Z/McsaepsSzMA==}
 
-  '@quenty/symbol@3.5.2':
-    resolution: {integrity: sha512-Opt3Pvdie3LDScZms7eTe+5rFUIRP4S1I7RFtiuyCF4XoDwJ2kjWO9bUNMX+zjumhaJ/96ZI5Y4D8mowyObs5Q==}
+  '@quenty/rxsignal@7.37.0':
+    resolution: {integrity: sha512-nuEAFqqG+l1qZCoj8oh72W8rsrSc21kYku5ZhVUGPKCHLugXryLOjo8ha0wz2uLzR1N3zk4mxMBrJmVNBtsTQw==}
 
-  '@quenty/table@3.9.2':
-    resolution: {integrity: sha512-uU0XEiWk2CHtdhcBnM2F7sU7jljD/D0crntozfPLfyl4BOHT3oWNr0HF7IfrKVxVo3WnDj3KBXV6iMmYY6q9vQ==}
+  '@quenty/servicebag@11.23.0':
+    resolution: {integrity: sha512-CXVtBJd8mf3F/diQ0dOOpn/F8aTc3OhfZS3AkIU6OyguoYKWhdYdUzXg7sOBTmso41h0/08En+t3fhSg6auC8Q==}
 
-  '@quenty/throttle@10.12.2':
-    resolution: {integrity: sha512-GC8pFbSZOmuAyOHU3q02JyKs25Vl/M4rsK+SZeFklqwPlb0I7LbLslSfsV0801OS4SmPnKn6+3i0CnkwNTP9QA==}
+  '@quenty/signal@7.15.0':
+    resolution: {integrity: sha512-avM7FmEXAl6DwoeILKZamF0ASzbssncTVF4mS2XcYFX4cxQqvcQVS4aDKhMIEBQC509tzUvYrpUa9HNB/shLig==}
 
-  '@quenty/timedtween@7.36.1':
-    resolution: {integrity: sha512-Qom99rfhGnl4Hi8KEp4WQ4NaV9aiOIMsKqtDwjHZuus27XFlWdn5Aaen6FtXHSJ4+nCbpoziI5Hlg6dpnUBzhw==}
+  '@quenty/spring@10.14.0':
+    resolution: {integrity: sha512-tpvnjIKdGF/5wW0HcA5l/QQkCNroUb7Bwkd+TWrvSE9osIQb4xDwbGifkdh1larqpxlcYO9jjQin+VoqP/yRVA==}
 
-  '@quenty/transitionmodel@7.38.1':
-    resolution: {integrity: sha512-zd3O8CoRSS5QnKqLQwJAN925OMOjaNwSrSRWHvuN59Nw1bk7Xq3RxTGwYj31go54xEQpreCZA1c34FUKmc0w9Q==}
+  '@quenty/steputils@3.11.0':
+    resolution: {integrity: sha512-dOD+fSciF5wpo/gkGUF/n1RLeLzx4o4nYDbcFmacZkPc1NAkc8y0pZtnWwf+OMdnLJm+0wPtHbFb5rvqHMPDCA==}
 
-  '@quenty/typeutils@1.3.0':
-    resolution: {integrity: sha512-QHhZypCGIhHFHItRMA7XiRNdcWbq2KnuJNkSKSd4sVltaPA5O/8UMyzhtSyCeCqZom86BkEp6VNSOxFXN8ltSw==}
+  '@quenty/string@3.7.0':
+    resolution: {integrity: sha512-GcJQVpvKSVMT8a5CetZrjFXHdf9rFqNIQvAJI+oTbwH5sc8/1VeWllsenI+xU4PBjDiMYFotdC1A2wtwslct7A==}
 
-  '@quenty/uiobjectutils@6.29.1':
-    resolution: {integrity: sha512-XPRT7nFejfJK1I8hebCqg439XUTHNOWyFiu4378cvc5qczWttlcIMKkDmtZkmgtn1SvaqY6fSfp4wVtYeSAh2Q==}
+  '@quenty/symbol@3.7.0':
+    resolution: {integrity: sha512-PwUdgP4e+vPOlDQN7BzLOWpJQ3jyt5DfVea7HkSxL5gHQO9BoNwdBbTtX3VkNg7G3DcUdycpV7wPk+3r9idaxQ==}
 
-  '@quenty/valuebaseutils@13.30.1':
-    resolution: {integrity: sha512-fTsMsX33Z5wodgXrhyEzMFIX0dPQEX8f6tllWSDI6vYf0nZSgcxVOf7jBFhLPPBLUYMvZlYgMN2YMQfOFvbo5A==}
+  '@quenty/table@3.11.0':
+    resolution: {integrity: sha512-9Wm5SPjXTJBKjMCC3eNVXRMEfpbpp0fZMqaqCr+JMycNMBihlaNDmz0/zpDvQPrxsBDpfibmh0L9TaWvnE/mHA==}
 
-  '@quenty/valueobject@13.31.1':
-    resolution: {integrity: sha512-9Rt1jXvhb+NVZfaS20ZPXK05KhxkG3pWJIMYtUa5XbB4CMlOdRej3L/62NsRZSaBuI6D1fDwNNG4ShG9tBnz2Q==}
+  '@quenty/throttle@10.17.0':
+    resolution: {integrity: sha512-xieGQjA7q6pNha23l0GEGUriaXMmIdYISRPo6Qzyu+Dk696+PA1fKnsi590ZTns4zHwtrDtAMS+22pYc4PDWkA==}
 
-  '@quentystudios/jest-lua@3.10.0-quenty.2':
-    resolution: {integrity: sha512-TE7vhnYjygcBjjqeKLsmbwxhJeiDeekh/E2xcvQ0VZAwHNr+Yn1pk1n/PRJu+KtH2fWYkw20pQO4o/hKPs0lRA==}
+  '@quenty/timedtween@7.53.0':
+    resolution: {integrity: sha512-2QlCMIfRT7Yji30qw+1cNEZFNk9u0PHDCRMfUcK/rNB4wJeDrkCKMrzHs0+O09vzA0+zH0YYKij+BMhB61Tdug==}
+
+  '@quenty/transitionmodel@7.55.0':
+    resolution: {integrity: sha512-13YAapzxCs8/QQaxWNnxcAXmg8IYS/JsiCXO50MO7q1yK4S9aHPqinOHFXZhkLOE0qASh88Y+26o6dPgETPLvQ==}
+
+  '@quenty/tuple@1.11.0':
+    resolution: {integrity: sha512-bqlEwOiIJEaTHcKEmL1lYmv5cLrmc3F+BriqfWAO/wHrVtFm/I2gOkmv9vPLeATZbZ9oFQAHEhe/z7HQG1k5HA==}
+
+  '@quenty/typeutils@1.5.0':
+    resolution: {integrity: sha512-TqkL/4EI76z4qla2lLGcQureHQYi0EMOFaAs5ET/Ox2WUeK5V2wBnYzaerdYPOj1feZ9AdQynsNR5/nhjX32rQ==}
+
+  '@quenty/uiobjectutils@6.44.0':
+    resolution: {integrity: sha512-6njLZS0coUJFopSsWCR0kswXTeMkxKJn1uC/BacaxQctk89ztS++pmY499sHjrTtH3vhMgGoXDpXW74hPoW9IQ==}
+
+  '@quenty/valuebaseutils@13.40.0':
+    resolution: {integrity: sha512-fAOQ1itoJ55YmXhG1l/WZNLGS9mpg1eo2NXqDgRK6hB7gfn4UZUtthrfAjs/8j+m7NaCBvascToHMKa96voA5Q==}
+
+  '@quenty/valueobject@13.41.0':
+    resolution: {integrity: sha512-5nz3NxcDNXb/G+7VWYD95is7zEOMh9+BL6O17OLe2z3ThjIpPlKLsBB2SPgB8WBlKR90rURE+Yn/0iXEywB/Ng==}
+
+  '@quentystudios/jest-lua@3.10.0-quenty.3':
+    resolution: {integrity: sha512-uPKcBZ7iTY6n7HQAhPW7cZ6PWnMG3Es52kMzRZ9EjrDYN8PaJZSuznrKYChHLR43eErZXAQKhJ0Sq4AF4F5GsQ==}
+
+  '@quentystudios/t@3.0.0':
+    resolution: {integrity: sha512-YUBaDzrs69scFgRpzASLOpcvxKho8oaUipyHO+A9z+aRW/ursRhzCXjRtPZ08uoU+fba/cohZuZMMGDMpncg1w==}
 
 snapshots:
 
-  '@quenty/acceltween@2.7.0': {}
+  '@quenty/acceltween@2.10.0': {}
 
-  '@quenty/baseobject@10.13.0':
+  '@quenty/baseobject@10.18.0':
     dependencies:
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
 
-  '@quenty/basicpane@13.31.1':
+  '@quenty/basicpane@13.41.0':
     dependencies:
-      '@quenty/brio': 14.30.1
-      '@quenty/ducktype': 5.11.0
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/rx': 13.28.3
-      '@quenty/signal': 7.13.1
-      '@quenty/valueobject': 13.31.1
+      '@quenty/brio': 14.40.0
+      '@quenty/ducktype': 5.13.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/rx': 13.37.0
+      '@quenty/signal': 7.15.0
+      '@quenty/valueobject': 13.41.0
 
-  '@quenty/blend@12.36.1':
+  '@quenty/bindable-utils@1.3.0':
     dependencies:
-      '@quenty/acceltween': 2.7.0
-      '@quenty/brio': 14.30.1
-      '@quenty/ducktype': 5.11.0
-      '@quenty/instanceutils': 13.30.1
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/nevermore-test-runner': 1.4.0
-      '@quenty/promise': 10.18.1
-      '@quenty/rx': 13.28.3
-      '@quenty/signal': 7.13.1
-      '@quenty/spring': 10.12.0
-      '@quenty/steputils': 3.6.3
-      '@quenty/string': 3.3.7
-      '@quenty/uiobjectutils': 6.29.1
-      '@quenty/valuebaseutils': 13.30.1
-      '@quenty/valueobject': 13.31.1
-      '@quentystudios/jest-lua': 3.10.0-quenty.2
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/symbol': 3.7.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/brio@14.30.1':
+  '@quenty/blend@12.53.0':
     dependencies:
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/nevermore-test-runner': 1.4.0
-      '@quenty/rx': 13.28.3
-      '@quenty/signal': 7.13.1
-      '@quenty/steputils': 3.6.3
-      '@quenty/table': 3.9.2
-      '@quentystudios/jest-lua': 3.10.0-quenty.2
+      '@quenty/acceltween': 2.10.0
+      '@quenty/brio': 14.40.0
+      '@quenty/ducktype': 5.13.0
+      '@quenty/instanceutils': 13.40.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/promise': 10.27.0
+      '@quenty/rx': 13.37.0
+      '@quenty/signal': 7.15.0
+      '@quenty/spring': 10.14.0
+      '@quenty/steputils': 3.11.0
+      '@quenty/string': 3.7.0
+      '@quenty/uiobjectutils': 6.44.0
+      '@quenty/valuebaseutils': 13.40.0
+      '@quenty/valueobject': 13.41.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/cancellabledelay@3.6.2': {}
-
-  '@quenty/canceltoken@11.19.1':
+  '@quenty/brio@14.40.0':
     dependencies:
-      '@quenty/ducktype': 5.11.0
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/promise': 10.18.1
-      '@quenty/signal': 7.13.1
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/rx': 13.37.0
+      '@quenty/signal': 7.15.0
+      '@quenty/steputils': 3.11.0
+      '@quenty/table': 3.11.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/deferred@2.3.2': {}
+  '@quenty/cancellabledelay@3.8.0': {}
 
-  '@quenty/ducktype@5.11.0':
+  '@quenty/canceltoken@11.28.0':
     dependencies:
-      '@quenty/loader': 10.11.0
+      '@quenty/ducktype': 5.13.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/promise': 10.27.0
+      '@quenty/signal': 7.15.0
 
-  '@quenty/enumutils@3.4.6': {}
-
-  '@quenty/gamescalingutils@13.36.1':
+  '@quenty/collectionserviceutils@8.41.0':
     dependencies:
-      '@quenty/baseobject': 10.13.0
-      '@quenty/blend': 12.36.1
-      '@quenty/instanceutils': 13.30.1
-      '@quenty/loader': 10.11.0
-      '@quenty/rx': 13.28.3
-      '@quenty/valueobject': 13.31.1
+      '@quenty/brio': 14.40.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/rx': 13.37.0
 
-  '@quenty/genericscreenguiprovider@13.39.1':
+  '@quenty/deferred@2.5.0': {}
+
+  '@quenty/ducktype@5.13.0':
     dependencies:
-      '@quenty/blend': 12.36.1
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/rx': 13.28.3
-      '@quenty/servicebag': 11.18.1
-      '@quenty/string': 3.3.7
-      '@quenty/uiobjectutils': 6.29.1
-      '@quenty/valueobject': 13.31.1
+      '@quenty/loader': 10.13.0
 
-  '@quenty/instanceutils@13.30.1':
+  '@quenty/enumutils@3.6.0': {}
+
+  '@quenty/gamescalingutils@13.53.0':
     dependencies:
-      '@quenty/brio': 14.30.1
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/nevermore-test-runner': 1.4.0
-      '@quenty/rx': 13.28.3
-      '@quenty/symbol': 3.5.2
-      '@quentystudios/jest-lua': 3.10.0-quenty.2
+      '@quenty/baseobject': 10.18.0
+      '@quenty/blend': 12.53.0
+      '@quenty/instanceutils': 13.40.0
+      '@quenty/loader': 10.13.0
+      '@quenty/rx': 13.37.0
+      '@quenty/valueobject': 13.41.0
 
-  '@quenty/loader@10.11.0': {}
-
-  '@quenty/maid@3.9.0':
+  '@quenty/genericscreenguiprovider@13.56.0':
     dependencies:
-      '@quenty/loader': 10.11.0
-      '@quenty/nevermore-test-runner': 1.4.0
-      '@quentystudios/jest-lua': 3.10.0-quenty.2
+      '@quenty/blend': 12.53.0
+      '@quenty/jestutils': 1.3.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/rx': 13.37.0
+      '@quenty/servicebag': 11.23.0
+      '@quenty/string': 3.7.0
+      '@quenty/uiobjectutils': 6.44.0
+      '@quenty/valueobject': 13.41.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/math@2.7.5': {}
-
-  '@quenty/nevermore-test-runner@1.4.0':
+  '@quenty/instance-path@1.4.0':
     dependencies:
-      '@quenty/loader': 10.11.0
-      '@quentystudios/jest-lua': 3.10.0-quenty.2
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/promise@10.18.1':
+  '@quenty/instanceutils@13.40.0':
     dependencies:
-      '@quenty/deferred': 2.3.2
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/math': 2.7.5
-      '@quenty/signal': 7.13.1
+      '@quenty/brio': 14.40.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/rx': 13.37.0
+      '@quenty/symbol': 3.7.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/promisemaid@5.18.1':
+  '@quenty/jestutils@1.3.0':
     dependencies:
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/promise': 10.18.1
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/promptqueue@1.37.1':
+  '@quenty/loader@10.13.0': {}
+
+  '@quenty/lrucache@1.12.0':
     dependencies:
-      '@quenty/baseobject': 10.13.0
-      '@quenty/loader': 10.11.0
-      '@quenty/promise': 10.18.1
-      '@quenty/rx': 13.28.3
-      '@quenty/signal': 7.13.1
-      '@quenty/transitionmodel': 7.38.1
-      '@quenty/valueobject': 13.31.1
+      '@quenty/loader': 10.13.0
 
-  '@quenty/rx@13.28.3':
+  '@quenty/maid@3.14.0':
     dependencies:
-      '@quenty/cancellabledelay': 3.6.2
-      '@quenty/canceltoken': 11.19.1
-      '@quenty/ducktype': 5.11.0
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/nevermore-test-runner': 1.4.0
-      '@quenty/promise': 10.18.1
-      '@quenty/signal': 7.13.1
-      '@quenty/symbol': 3.5.2
-      '@quenty/table': 3.9.2
-      '@quenty/throttle': 10.12.2
-      '@quenty/typeutils': 1.3.0
-      '@quentystudios/jest-lua': 3.10.0-quenty.2
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/rxsignal@7.28.3':
+  '@quenty/math@2.9.0': {}
+
+  '@quenty/nevermore-test-runner@1.8.0':
     dependencies:
-      '@quenty/loader': 10.11.0
-      '@quenty/rx': 13.28.3
+      '@quenty/loader': 10.13.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/servicebag@11.18.1':
+  '@quenty/playermock@1.13.0':
     dependencies:
-      '@quenty/baseobject': 10.13.0
-      '@quenty/loader': 10.11.0
-      '@quenty/signal': 7.13.1
+      '@quenty/bindable-utils': 1.3.0
+      '@quenty/enumutils': 3.6.0
+      '@quenty/instance-path': 1.4.0
+      '@quenty/jestutils': 1.3.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/rx': 13.37.0
+      '@quenty/servicebag': 11.23.0
+      '@quenty/signal': 7.15.0
+      '@quenty/steputils': 3.11.0
+      '@quenty/table': 3.11.0
+      '@quenty/tuple': 1.11.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+      '@quentystudios/t': 3.0.0
 
-  '@quenty/signal@7.13.1':
+  '@quenty/promise@10.27.0':
     dependencies:
-      '@quenty/loader': 10.11.0
+      '@quenty/deferred': 2.5.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/math': 2.9.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/signal': 7.15.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/spring@10.12.0':
+  '@quenty/promisemaid@5.27.0':
     dependencies:
-      '@quenty/ducktype': 5.11.0
-      '@quenty/loader': 10.11.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/promise': 10.27.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/steputils@3.6.3': {}
-
-  '@quenty/string@3.3.7': {}
-
-  '@quenty/symbol@3.5.2': {}
-
-  '@quenty/table@3.9.2': {}
-
-  '@quenty/throttle@10.12.2':
+  '@quenty/promptqueue@1.54.0':
     dependencies:
-      '@quenty/loader': 10.11.0
-      '@quenty/nevermore-test-runner': 1.4.0
-      '@quenty/typeutils': 1.3.0
-      '@quentystudios/jest-lua': 3.10.0-quenty.2
+      '@quenty/baseobject': 10.18.0
+      '@quenty/loader': 10.13.0
+      '@quenty/promise': 10.27.0
+      '@quenty/rx': 13.37.0
+      '@quenty/signal': 7.15.0
+      '@quenty/transitionmodel': 7.55.0
+      '@quenty/valueobject': 13.41.0
 
-  '@quenty/timedtween@7.36.1':
+  '@quenty/rx@13.37.0':
     dependencies:
-      '@quenty/basicpane': 13.31.1
-      '@quenty/blend': 12.36.1
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/math': 2.7.5
-      '@quenty/promise': 10.18.1
-      '@quenty/promisemaid': 5.18.1
-      '@quenty/rx': 13.28.3
-      '@quenty/signal': 7.13.1
-      '@quenty/steputils': 3.6.3
-      '@quenty/valueobject': 13.31.1
+      '@quenty/cancellabledelay': 3.8.0
+      '@quenty/canceltoken': 11.28.0
+      '@quenty/ducktype': 5.13.0
+      '@quenty/jestutils': 1.3.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/promise': 10.27.0
+      '@quenty/signal': 7.15.0
+      '@quenty/symbol': 3.7.0
+      '@quenty/table': 3.11.0
+      '@quenty/throttle': 10.17.0
+      '@quenty/typeutils': 1.5.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/transitionmodel@7.38.1':
+  '@quenty/rxsignal@7.37.0':
     dependencies:
-      '@quenty/baseobject': 10.13.0
-      '@quenty/basicpane': 13.31.1
-      '@quenty/blend': 12.36.1
-      '@quenty/ducktype': 5.11.0
-      '@quenty/instanceutils': 13.30.1
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/promise': 10.18.1
-      '@quenty/rx': 13.28.3
-      '@quenty/signal': 7.13.1
-      '@quenty/spring': 10.12.0
-      '@quenty/timedtween': 7.36.1
-      '@quenty/valueobject': 13.31.1
+      '@quenty/loader': 10.13.0
+      '@quenty/rx': 13.37.0
 
-  '@quenty/typeutils@1.3.0':
+  '@quenty/servicebag@11.23.0':
     dependencies:
-      '@quenty/loader': 10.11.0
+      '@quenty/baseobject': 10.18.0
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/signal': 7.15.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/uiobjectutils@6.29.1':
+  '@quenty/signal@7.15.0':
     dependencies:
-      '@quenty/brio': 14.30.1
-      '@quenty/enumutils': 3.4.6
-      '@quenty/instanceutils': 13.30.1
-      '@quenty/loader': 10.11.0
-      '@quenty/rx': 13.28.3
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/valuebaseutils@13.30.1':
+  '@quenty/spring@10.14.0':
     dependencies:
-      '@quenty/brio': 14.30.1
-      '@quenty/instanceutils': 13.30.1
-      '@quenty/loader': 10.11.0
-      '@quenty/promise': 10.18.1
-      '@quenty/rx': 13.28.3
-      '@quenty/rxsignal': 7.28.3
+      '@quenty/ducktype': 5.13.0
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quenty/valueobject@13.31.1':
+  '@quenty/steputils@3.11.0':
     dependencies:
-      '@quenty/brio': 14.30.1
-      '@quenty/ducktype': 5.11.0
-      '@quenty/loader': 10.11.0
-      '@quenty/maid': 3.9.0
-      '@quenty/rx': 13.28.3
-      '@quenty/signal': 7.13.1
-      '@quenty/valuebaseutils': 13.30.1
+      '@quenty/jestutils': 1.3.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
 
-  '@quentystudios/jest-lua@3.10.0-quenty.2': {}
+  '@quenty/string@3.7.0':
+    dependencies:
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+
+  '@quenty/symbol@3.7.0': {}
+
+  '@quenty/table@3.11.0': {}
+
+  '@quenty/throttle@10.17.0':
+    dependencies:
+      '@quenty/jestutils': 1.3.0
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/typeutils': 1.5.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+
+  '@quenty/timedtween@7.53.0':
+    dependencies:
+      '@quenty/basicpane': 13.41.0
+      '@quenty/blend': 12.53.0
+      '@quenty/jestutils': 1.3.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/math': 2.9.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/promise': 10.27.0
+      '@quenty/promisemaid': 5.27.0
+      '@quenty/rx': 13.37.0
+      '@quenty/signal': 7.15.0
+      '@quenty/steputils': 3.11.0
+      '@quenty/valueobject': 13.41.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+
+  '@quenty/transitionmodel@7.55.0':
+    dependencies:
+      '@quenty/acceltween': 2.10.0
+      '@quenty/baseobject': 10.18.0
+      '@quenty/basicpane': 13.41.0
+      '@quenty/blend': 12.53.0
+      '@quenty/ducktype': 5.13.0
+      '@quenty/instanceutils': 13.40.0
+      '@quenty/jestutils': 1.3.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/promise': 10.27.0
+      '@quenty/rx': 13.37.0
+      '@quenty/signal': 7.15.0
+      '@quenty/spring': 10.14.0
+      '@quenty/steputils': 3.11.0
+      '@quenty/timedtween': 7.53.0
+      '@quenty/valueobject': 13.41.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+
+  '@quenty/tuple@1.11.0':
+    dependencies:
+      '@quenty/loader': 10.13.0
+      '@quenty/lrucache': 1.12.0
+
+  '@quenty/typeutils@1.5.0':
+    dependencies:
+      '@quenty/loader': 10.13.0
+
+  '@quenty/uiobjectutils@6.44.0':
+    dependencies:
+      '@quenty/brio': 14.40.0
+      '@quenty/enumutils': 3.6.0
+      '@quenty/instanceutils': 13.40.0
+      '@quenty/loader': 10.13.0
+      '@quenty/playermock': 1.13.0
+      '@quenty/rx': 13.37.0
+
+  '@quenty/valuebaseutils@13.40.0':
+    dependencies:
+      '@quenty/brio': 14.40.0
+      '@quenty/instanceutils': 13.40.0
+      '@quenty/loader': 10.13.0
+      '@quenty/promise': 10.27.0
+      '@quenty/rx': 13.37.0
+      '@quenty/rxsignal': 7.37.0
+
+  '@quenty/valueobject@13.41.0':
+    dependencies:
+      '@quenty/brio': 14.40.0
+      '@quenty/ducktype': 5.13.0
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/rx': 13.37.0
+      '@quenty/signal': 7.15.0
+      '@quenty/valuebaseutils': 13.40.0
+
+  '@quentystudios/jest-lua@3.10.0-quenty.3': {}
+
+  '@quentystudios/t@3.0.0': {}

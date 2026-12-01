@@ -30,6 +30,8 @@
   "dependencies": {
     "@quenty/basicpane": "^13.39.1",
     "@quenty/blend": "^12.51.1",
+    "@quenty/brio": "^14.40.0",
+    "@quenty/collectionserviceutils": "^8.41.0",
     "@quenty/gamescalingutils": "^13.51.1",
     "@quenty/genericscreenguiprovider": "^13.54.1",
     "@quenty/loader": "^10.11.3",
